@@ -265,9 +265,9 @@
 
     <div class="section-tabs" id="section-tabs">
       <button type="button" class="tab-btn active" data-section="ALL">All Questions (60)</button>
-      <button type="button" class="tab-btn" data-section="I">Section I: Intro to Physics</button>
-      <button type="button" class="tab-btn" data-section="II">Section II: Kinematics</button>
-      <button type="button" class="tab-btn" data-section="III">Section III: Kinematic Equations</button>
+      <button type="button" class="tab-btn" data-section="I">Section I: Waves and Sound</button>
+      <button type="button" class="tab-btn" data-section="II">Section II: Light and Optics</button>
+      <button type="button" class="tab-btn" data-section="III">Section III: Electricity and Circuits</button>
     </div>
 
     <form id="exam-form">
@@ -293,622 +293,622 @@
   </div>
 
   <script>
-    // Master Question Bank extracted directly from LaTeX source
+    // Master Question Bank converted from LaTeX source
     const SECTIONS = [
       {
         id: "I",
-        title: "Section I. Introduction to Physics [20 points]",
+        title: "Section I. Waves and Sound [20 points]",
         questions: [
           {
             num: 1,
-            prompt: "What is the primary aim of physics?",
+            prompt: "Which part of a transverse wave represents the highest point above the rest position?",
             options: [
-              { text: "To classify all living organisms", correct: false },
-              { text: "To describe the fundamental aspects in the universe", correct: true },
-              { text: "To study the chemical composition of matter", correct: false },
-              { text: "To predict economic trends", correct: false }
+              { text: "Crest", correct: true },
+              { text: "Trough", correct: false },
+              { text: "Wavelength", correct: false },
+              { text: "Period", correct: false }
             ]
           },
           {
             num: 2,
-            prompt: "Which of the following is an example of a <strong>fundamental quantity</strong> in the SI system?",
+            prompt: "Which type of wave requires a material medium in order to travel?",
             options: [
-              { text: "Area", correct: false },
-              { text: "Speed", correct: false },
-              { text: "Temperature", correct: true },
-              { text: "Force", correct: false }
+              { text: "Electromagnetic", correct: false },
+              { text: "Light", correct: false },
+              { text: "Radio", correct: false },
+              { text: "Mechanical", correct: true }
             ]
           },
           {
             num: 3,
-            prompt: "Which branch of physics studies the relationship between heat and other forms of energy?",
+            prompt: "In air, a sound wave is classified as a:",
             options: [
-              { text: "Mechanics", correct: false },
-              { text: "Optics", correct: false },
-              { text: "Thermodynamics", correct: true },
-              { text: "Electromagnetism", correct: false }
+              { text: "Transverse", correct: false },
+              { text: "Longitudinal", correct: true },
+              { text: "Surface", correct: false },
+              { text: "Standing", correct: false }
             ]
           },
           {
             num: 4,
-            prompt: "Which branch of physics studies the behavior and properties of light, including its generation, propagation, and interaction with matter?",
+            prompt: "Under typical conditions, in which state of matter does sound generally travel fastest?",
             options: [
-              { text: "Mechanics", correct: false },
-              { text: "Optics", correct: true },
-              { text: "Thermodynamics", correct: false },
-              { text: "Electromagnetism", correct: false }
+              { text: "Gas", correct: false },
+              { text: "Liquid", correct: false },
+              { text: "Solid", correct: true },
+              { text: "Vacuum", correct: false }
             ]
           },
           {
             num: 5,
-            prompt: "To convert 4600 millimeters to meters, using the metric prefix trick, you should:",
+            prompt: "What is an <em>echo</em>?",
             options: [
-              { text: "Move the decimal 3 places to the right", correct: false },
-              { text: "Move the decimal 2 places to the right", correct: false },
-              { text: "Move the decimal 3 places to the left", correct: true },
-              { text: "Move the decimal 2 places to the left", correct: false }
+              { text: "The bending of sound around corners", correct: false },
+              { text: "The reflection of sound heard after the original sound", correct: true },
+              { text: "The cancellation of two sound waves", correct: false },
+              { text: "The spreading of sound through a narrow gap", correct: false }
             ]
           },
           {
             num: 6,
-            prompt: "Convert $3.5$ kilometers ($\\text{km}$) into meters ($\\text{m}$).",
+            prompt: "The <em>Doppler effect</em> refers to a change in observed wave frequency caused by:",
             options: [
-              { text: "$35 \\text{ m}$", correct: false },
-              { text: "$350 \\text{ m}$", correct: false },
-              { text: "$3500 \\text{ m}$", correct: true },
-              { text: "$35000 \\text{ m}$", correct: false }
+              { text: "Relative motion between a wave source and an observer", correct: true },
+              { text: "A change in the amplitude of the wave", correct: false },
+              { text: "Complete absorption of the wave by a wall", correct: false },
+              { text: "A change in the color of a light source", correct: false }
             ]
           },
           {
             num: 7,
-            prompt: "Which of the following is a <strong>derived quantity</strong>?",
+            prompt: "Which formula correctly relates wave speed ($v$), frequency ($f$), and wavelength ($\\lambda$)?",
             options: [
-              { text: "Kilogram ($\\text{kg}$)", correct: false },
-              { text: "Candela ($\\text{cd}$)", correct: false },
-              { text: "Newton ($\\text{N}$)", correct: true },
-              { text: "Mole ($\\text{mol}$)", correct: false }
+              { text: "$v = \\dfrac{f}{\\lambda}$", correct: false },
+              { text: "$v = f\\lambda$", correct: true },
+              { text: "$v = \\dfrac{\\lambda}{f^2}$", correct: false },
+              { text: "$v = f + \\lambda$", correct: false }
             ]
           },
           {
             num: 8,
-            prompt: "Which of the following is an example of a <strong>scalar</strong> quantity?",
+            prompt: "How does increasing the frequency of a sound wave affect the sound you hear?",
             options: [
-              { text: "Displacement", correct: false },
-              { text: "Acceleration", correct: false },
-              { text: "Force", correct: false },
-              { text: "Speed", correct: true }
+              { text: "It makes the pitch higher.", correct: true },
+              { text: "It makes the pitch lower.", correct: false },
+              { text: "It makes the sound travel slower in air.", correct: false },
+              { text: "It removes all echoes.", correct: false }
             ]
           },
           {
             num: 9,
-            prompt: "A $100 \\text{ N}$ force is applied vertically. To represent this vector using a scale of $1 \\text{ cm} = 25 \\text{ N}$, how long should the arrow be drawn?",
+            prompt: "If two sound waves in air have the same frequency, the wave with the larger amplitude sounds:",
             options: [
-              { text: "$1 \\text{ cm}$", correct: false },
-              { text: "$2 \\text{ cm}$", correct: false },
-              { text: "$3 \\text{ cm}$", correct: false },
-              { text: "$4 \\text{ cm}$", correct: true }
+              { text: "Higher in pitch", correct: false },
+              { text: "Lower in pitch", correct: false },
+              { text: "Louder", correct: true },
+              { text: "Faster", correct: false }
             ]
           },
           {
             num: 10,
-            prompt: "An electrical wire has length of 50 inches. What is the length approximately in centimeters? (Recall that 1 inch = 2.54 cm)",
+            prompt: "Why is a distinct echo usually not heard when standing very close to a large wall?",
             options: [
-              { text: "$12.7 \\text{ cm}$", correct: false },
-              { text: "$25.4 \\text{ cm}$", correct: false },
-              { text: "$127 \\text{ cm}$", correct: true },
-              { text: "$1270 \\text{ cm}$", correct: false }
+              { text: "Sound cannot reflect off hard walls.", correct: false },
+              { text: "The reflected sound returns too quickly and blends with the original sound.", correct: true },
+              { text: "Sound stops moving near a wall.", correct: false },
+              { text: "The wavelength becomes zero near a wall.", correct: false }
             ]
           },
           {
             num: 11,
-            prompt: "In the graphical representation of the vector, what does the length of the arrow indicate?",
+            prompt: "Why does sound travel faster in warmer air than in cooler air?",
             options: [
-              { text: "The vector's direction", correct: false },
-              { text: "The vector's starting point", correct: false },
-              { text: "The vector's magnitude", correct: true },
-              { text: "The vector's endpoint", correct: false }
+              { text: "Air molecules move faster at higher temperatures and pass vibrations sooner.", correct: true },
+              { text: "Warm air has no molecules in the way.", correct: false },
+              { text: "Gravity is weaker in warm air.", correct: false },
+              { text: "Sound waves lose frequency in warm air.", correct: false }
             ]
           },
           {
             num: 12,
-            prompt: "Two forces, $\\vec{F_1} = 6 \\text{ N}$ to the right and $\\vec{F_2} = 8 \\text{ N}$ to the right, are applied to an object. What is the resultant force?",
+            prompt: "When a sounding car moves <em>toward</em> a stationary listener, what happens to the pitch heard by the listener?",
             options: [
-              { text: "$0 \\text{ N}$, to the right", correct: false },
-              { text: "$2 \\text{ N}$, to the right", correct: false },
-              { text: "$10 \\text{ N}$, to the right", correct: false },
-              { text: "$14 \\text{ N}$, to the right", correct: true }
+              { text: "It increases (sounds higher).", correct: true },
+              { text: "It decreases (sounds lower).", correct: false },
+              { text: "It drops to zero.", correct: false },
+              { text: "It alternates up and down every second.", correct: false }
             ]
           },
           {
             num: 13,
-            prompt: "A vector $\\vec{A}$ has a magnitude of $10 \\text{ m}$ at an angle of $240^\\circ$ from the positive $x$-axis (Quadrant III). What is the sign of its horizontal ($\\vec{A}_x$) and vertical ($\\vec{A}_y$) components, respectively?",
+            prompt: "A water wave has a frequency of $50\\text{ Hz}$ and a wavelength of $6\\text{ m}$. What is its speed?",
             options: [
-              { text: "Positive, Positive", correct: false },
-              { text: "Negative, Negative", correct: true },
-              { text: "Positive, Negative", correct: false },
-              { text: "Negative, Positive", correct: false }
+              { text: "$8.33\\text{ m/s}$", correct: false },
+              { text: "$56\\text{ m/s}$", correct: false },
+              { text: "$300\\text{ m/s}$", correct: true },
+              { text: "$1500\\text{ m/s}$", correct: false }
             ]
           },
           {
             num: 14,
-            prompt: "The head-to-tail method for vector addition graphically finds the resultant vector by drawing the resultant from the:",
+            prompt: "A sound wave travels through air at $340\\text{ m/s}$ with a frequency of $170\\text{ Hz}$. What is its wavelength?",
             options: [
-              { text: "Head of the first vector to the head of the last vector.", correct: false },
-              { text: "Tail of the first vector to the tail of the last vector.", correct: false },
-              { text: "Tail of the first vector to the head of the last vector.", correct: true },
-              { text: "Head of the last vector to the tail of the first vector.", correct: false }
+              { text: "$0.5\\text{ m}$", correct: false },
+              { text: "$2.0\\text{ m}$", correct: true },
+              { text: "$170\\text{ m}$", correct: false },
+              { text: "$510\\text{ m}$", correct: false }
             ]
           },
           {
             num: 15,
-            prompt: "If the magnitude of vector $\\vec{A}$ is $A$ and the direction is $\\theta$, how do we compute for the horizontal component $\\vec{A}_x$?",
+            prompt: "You clap your hands in front of a cliff, and the echo returns $0.50\\text{ s}$ later. If the speed of sound is $340\\text{ m/s}$, how far away is the cliff?",
             options: [
-              { text: "$\\vec{A}_x=A\\times \\sin{\\theta}$", correct: false },
-              { text: "$\\vec{A}_x=A\\times \\cos{\\theta}$", correct: true },
-              { text: "$\\vec{A}_x=\\theta\\times \\sin{A}$", correct: false },
-              { text: "$\\vec{A}_x=\\theta\\times \\cos{A}$", correct: false }
+              { text: "$85\\text{ m}$", correct: true },
+              { text: "$170\\text{ m}$", correct: false },
+              { text: "$340\\text{ m}$", correct: false },
+              { text: "$680\\text{ m}$", correct: false }
             ]
           },
           {
             num: 16,
-            prompt: "If the magnitude of vector $\\vec{A}$ is $A$ and the direction is $\\theta$, how do we compute for the vertical component $\\vec{A}_y$?",
+            prompt: "A flat wall is $170\\text{ m}$ away from a student. If the speed of sound is $340\\text{ m/s}$, how long after shouting does the student hear the echo?",
             options: [
-              { text: "$\\vec{A}_y=A\\times \\sin{\\theta}$", correct: true },
-              { text: "$\\vec{A}_y=A\\times \\cos{\\theta}$", correct: false },
-              { text: "$\\vec{A}_y=\\theta\\times \\sin{A}$", correct: false },
-              { text: "$\\vec{A}_y=\\theta\\times \\cos{A}$", correct: false }
+              { text: "$0.25\\text{ s}$", correct: false },
+              { text: "$0.50\\text{ s}$", correct: false },
+              { text: "$1.0\\text{ s}$", correct: true },
+              { text: "$2.0\\text{ s}$", correct: false }
             ]
           },
           {
             num: 17,
-            prompt: "If the horizontal component of vector $\\vec{A}$ is $\\vec{A}_x$ and the vertical component is $\\vec{A}_y$, how do we compute for the magnitude of the resultant $\\vec{R}$?",
+            prompt: "A train horn sounds at a steady frequency as the train speeds <em>away</em> from a person standing on a platform. Compared to when the train is stationary, the person hears:",
             options: [
-              { text: "$\\vec{R}_y=\\sqrt{\\vec{A_x}+\\vec{A_y}}$", correct: false },
-              { text: "$\\vec{R}_y=\\sqrt{\\vec{A_x}^2+\\vec{A_y}^2}$", correct: true },
-              { text: "$\\vec{R}_y={\\vec{A_x}+\\vec{A_y}}$", correct: false },
-              { text: "$\\vec{R}_y={\\vec{A_x}^2+\\vec{A_y}^2}$", correct: false }
+              { text: "A higher pitch", correct: false },
+              { text: "A lower pitch", correct: true },
+              { text: "The exact same pitch", correct: false },
+              { text: "No sound at all", correct: false }
             ]
           },
           {
             num: 18,
-            prompt: "If the horizontal component of vector $\\vec{A}$ is $\\vec{A}_x$ and the vertical component is $\\vec{A}_y$, how do we compute for the direction of the resultant $\\theta$ measured from the positive $x-$axis?",
+            prompt: "Sound travels at about $343\\text{ m/s}$ in air and about $1480\\text{ m/s}$ in fresh water. If the same sound pulse enters water from air, which statement is true?",
             options: [
-              { text: "$\\theta=\\arctan{\\left(\\frac{\\vec{A_x}}{\\vec{A_y}}\\right)}$", correct: false },
-              { text: "$\\theta=\\arctan{\\left(\\frac{\\vec{A_y}}{\\vec{A_x}}\\right)}$", correct: true },
-              { text: "$\\theta=\\arctan{\\left({\\vec{A_x}}\\times{\\vec{A_y}}\\right)}$", correct: false },
-              { text: "$\\theta=\\arctan{\\left({\\vec{A_x}}+{\\vec{A_y}}\\right)}$", correct: false }
+              { text: "It slows down and its $\\lambda$ shortens.", correct: false },
+              { text: "It speeds up and its $\\lambda$ increases.", correct: true },
+              { text: "It speeds up and its frequency increases.", correct: false },
+              { text: "Its speed stays the same, but its $\\lambda$ doubles.", correct: false }
             ]
           },
           {
             num: 19,
-            prompt: "A vector $\\vec{V}$ is resolved into components: $\\vec{V}_x = 5 \\text{ units}$ and $\\vec{V}_y = 12 \\text{ units}$. The magnitude of $\\vec{V}$ is:",
+            prompt: "Two identical tuning forks are struck at different times: Fork 1 in cold morning air ($10\\,^\\circ\\text{C}$) and Fork 2 in warm afternoon air ($30\\,^\\circ\\text{C}$). How do the sound waves compare?",
             options: [
-              { text: "$7 \\text{ units}$", correct: false },
-              { text: "$10 \\text{ units}$", correct: false },
-              { text: "$13 \\text{ units}$", correct: true },
-              { text: "$17 \\text{ units}$", correct: false }
+              { text: "The wave in warm air travels faster than the wave in cold air.", correct: true },
+              { text: "The wave in cold air travels faster than the wave in warm air.", correct: false },
+              { text: "Both waves travel at the exact same speed.", correct: false },
+              { text: "Sound cannot travel in warm air.", correct: false }
             ]
           },
           {
             num: 20,
-            prompt: "A force $\\vec{F}$ of $50 \\text{ N}$ acts at an angle of $30^\\circ$ above the positive $x$-axis. What is the magnitude of the vertical component ($\\vec{F}_y$)?",
+            prompt: "A student stands $3.4\\text{ m}$ from a wall (speed of sound $= 340\\text{ m/s}$) and claims they will hear a clearly separated echo $0.02\\text{ s}$ after clapping. Why is this claim flawed in normal listening?",
             options: [
-              { text: "$43.3 \\text{ N}$", correct: false },
-              { text: "$35.4 \\text{ N}$", correct: false },
-              { text: "$25.0 \\text{ N}$", correct: true },
-              { text: "$50.0 \\text{ N}$", correct: false }
+              { text: "Sound cannot travel $3.4\\text{ m}$ in air.", correct: false },
+              { text: "A $0.02\\text{ s}$ delay is too brief to be heard as a separate echo rather than overlapping sound.", correct: true },
+              { text: "Sound speeds up to $680\\text{ m/s}$ when reflecting off a wall.", correct: false },
+              { text: "Echoes only happen outdoors over water.", correct: false }
             ]
           }
         ]
       },
       {
         id: "II",
-        title: "Section II. Kinematics [20 points]",
+        title: "Section II. Light and Optics [20 points]",
         questions: [
           {
             num: 21,
-            prompt: "What is <strong>motion</strong>?",
+            prompt: "Approximately how fast does light travel in a vacuum?",
             options: [
-              { text: "The change in position over a period of time.", correct: true },
-              { text: "The rate of change of velocity.", correct: false },
-              { text: "The change in direction of movement.", correct: false },
-              { text: "The change in velocity and direction.", correct: false }
+              { text: "$3.0 \\times 10^8\\text{ m/s}$", correct: true },
+              { text: "$3.0 \\times 10^5\\text{ m/s}$", correct: false },
+              { text: "$340\\text{ m/s}$", correct: false },
+              { text: "$1.5 \\times 10^6\\text{ m/s}$", correct: false }
             ]
           },
           {
             num: 22,
-            prompt: "What is meant by <strong>total distance</strong>?",
+            prompt: "According to the law of reflection, how does the angle of incidence compare to the angle of reflection (both measured from the normal line)?",
             options: [
-              { text: "The total length of the path traveled.", correct: true },
-              { text: "The rate of change of velocity.", correct: false },
-              { text: "The change in position, including direction.", correct: false },
-              { text: "The magnitude of the average velocity.", correct: false }
+              { text: "It is always smaller.", correct: false },
+              { text: "It is always larger.", correct: false },
+              { text: "It is equal.", correct: true },
+              { text: "It is always $90^\\circ$.", correct: false }
             ]
           },
           {
             num: 23,
-            prompt: "An object moving with a constant speed of $3 \\text{ m/s}$ means that the object:",
+            prompt: "In optics, what is the <em>normal line</em> at a point on a reflecting or refracting surface?",
             options: [
-              { text: "Covers a distance of 3 meters every second.", correct: true },
-              { text: "Covers a distance of 1 meter every 3 seconds.", correct: false },
-              { text: "Changes its direction every second.", correct: false },
-              { text: "Changes its acceleration every 3 meters.", correct: false }
+              { text: "A line parallel to the surface", correct: false },
+              { text: "A line drawn perpendicular ($90^\\circ$) to the surface at the point of contact", correct: true },
+              { text: "The line connecting two focal points", correct: false },
+              { text: "Any light ray passing through the center of curvature", correct: false }
             ]
           },
           {
             num: 24,
-            prompt: "An object moving with a constant acceleration of $3 \\text{ m/s}^2$ means that the object's velocity:",
+            prompt: "A <em>concave</em> mirror curves inward like a cave, whereas a <em>convex</em> mirror bulges outward like:",
             options: [
-              { text: "Stays constant at $3 \\text{ m/s}$.", correct: false },
-              { text: "Changes by $3 \\text{ m/s}$ every second.", correct: true },
-              { text: "Travels $3 \\text{ meters}$ every second.", correct: false },
-              { text: "Is equal to its distance traveled.", correct: false }
+              { text: "A flat tabletop", correct: false },
+              { text: "The back of a shiny spoon", correct: true },
+              { text: "A hollow tube", correct: false },
+              { text: "A dark curtain", correct: false }
             ]
           },
           {
             num: 25,
-            prompt: "A negative acceleration means:",
+            prompt: "What is the <em>focal point</em> of a spherical mirror?",
             options: [
-              { text: "The object's speed is increasing", correct: false },
-              { text: "The object's speed is decreasing", correct: true },
-              { text: "The object is not moving", correct: false },
-              { text: "The object is falling", correct: false }
+              { text: "The point where parallel light rays converge", correct: true },
+              { text: "The physical center of the glass disk", correct: false },
+              { text: "The distance from the mirror to the observer's eye", correct: false },
+              { text: "The brightest spot on a screen", correct: false }
             ]
           },
           {
             num: 26,
-            prompt: "If an object's position-time graph is a horizontal line, the object's velocity is:",
+            prompt: "What is <em>refraction</em>?",
             options: [
-              { text: "zero", correct: true },
-              { text: "constant and negative", correct: false },
-              { text: "constant and positive", correct: false },
-              { text: "changing", correct: false }
+              { text: "The bouncing of light off a smooth surface", correct: false },
+              { text: "The bending of light when it passes from one medium into another at an angle", correct: true },
+              { text: "The splitting of white light into colors inside a cloud only", correct: false },
+              { text: "The complete stopping of light inside glass", correct: false }
             ]
           },
           {
             num: 27,
-            prompt: "If an object's position-time graph is a line sloping upwards, the object's velocity is:",
+            prompt: "What does the <em>index of refraction</em> ($n$) of a medium measure?",
             options: [
-              { text: "zero", correct: false },
-              { text: "constant and negative", correct: false },
-              { text: "constant and positive", correct: true },
-              { text: "changing", correct: false }
+              { text: "How thick a lens is in centimeters", correct: false },
+              { text: "How much light slows down in the medium compared to a vacuum", correct: true },
+              { text: "The number of focal points a mirror has", correct: false },
+              { text: "The brightness of a light bulb in lumens", correct: false }
             ]
           },
           {
             num: 28,
-            prompt: "If an object's position-time graph is a line sloping downwards, the object's velocity is:",
+            prompt: "How does a <em>real image</em> differ from a <em>virtual image</em>?",
             options: [
-              { text: "zero", correct: false },
-              { text: "constant and negative", correct: true },
-              { text: "constant and positive", correct: false },
-              { text: "changing", correct: false }
+              { text: "A real image can be projected onto a screen; a virtual image cannot.", correct: true },
+              { text: "A real image is always upright; a virtual image is always upside down.", correct: false },
+              { text: "A real image only forms in water; a virtual image only forms in air.", correct: false },
+              { text: "A real image has no color; a virtual image is always magnified.", correct: false }
             ]
           },
           {
             num: 29,
-            prompt: "A velocity-time graph shows a straight line with a negative slope. This indicates the object is:",
+            prompt: "Why do drivers use <em>convex</em> side mirrors on vehicles?",
             options: [
-              { text: "Moving at a constant positive velocity.", correct: false },
-              { text: "Moving at a constant negative velocity.", correct: false },
-              { text: "Accelerating positively.", correct: false },
-              { text: "Decelerating (accelerating negatively).", correct: true }
+              { text: "They magnify distant cars to look closer than they are.", correct: false },
+              { text: "They provide a wider field of view, though objects look smaller.", correct: true },
+              { text: "They completely eliminate blind spots and glare at night.", correct: false },
+              { text: "They invert images so drivers see traffic right-side up.", correct: false }
             ]
           },
           {
             num: 30,
-            prompt: "A boat travels at $10 \\text{ m/s}$ relative to the water. The river flows at $3 \\text{ m/s}$ downstream. What is the boat's speed relative to the ground if it is traveling <strong>upstream</strong> (against the current)?",
+            prompt: "When a ray of light enters glass ($n \\approx 1.5$) from air ($n \\approx 1.0$) at an angle greater than $0^\\circ$ to the normal, which way does it bend?",
             options: [
-              { text: "$3 \\text{ m/s}$", correct: false },
-              { text: "$7 \\text{ m/s}$", correct: true },
-              { text: "$10 \\text{ m/s}$", correct: false },
-              { text: "$13 \\text{ m/s}$", correct: false }
+              { text: "Toward the normal line", correct: true },
+              { text: "Away from the normal line", correct: false },
+              { text: "Straight backward along the same path", correct: false },
+              { text: "It does not bend at all", correct: false }
             ]
           },
           {
             num: 31,
-            prompt: "A plane flies $100 \\text{ km/h}$ East into a headwind of $20 \\text{ km/h}$ West. What is the plane's velocity relative to the ground?",
+            prompt: "Why does a straight stick partially submerged in clear water appear bent at the water surface?",
             options: [
-              { text: "$120 \\text{ km/h}$ East", correct: false },
-              { text: "$100 \\text{ km/h}$ East", correct: false },
-              { text: "$80 \\text{ km/h}$ East", correct: true },
-              { text: "$20 \\text{ km/h}$ West", correct: false }
+              { text: "Light changes speed and direction (refracts) as it moves between water and air.", correct: true },
+              { text: "Water pulls the stick downward with gravity.", correct: false },
+              { text: "The stick melts slightly in cool water.", correct: false },
+              { text: "Water absorbs half of the stick's length.", correct: false }
             ]
           },
           {
             num: 32,
-            prompt: "To achieve the maximum resultant from two vectors, $\\vec{A}$ and $\\vec{B}$, they must be oriented at an angle of:",
+            prompt: "For a concave mirror, when an object is placed far beyond the center of curvature, its image is typically:",
             options: [
-              { text: "$180^\\circ$", correct: false },
-              { text: "$90^\\circ$", correct: false },
-              { text: "$0^\\circ$", correct: true },
-              { text: "$270^\\circ$", correct: false }
+              { text: "Real, inverted, and smaller than the object", correct: true },
+              { text: "Virtual, upright, and larger than the object", correct: false },
+              { text: "Virtual, inverted, and equal in size", correct: false },
+              { text: "Real, upright, and infinitely large", correct: false }
             ]
           },
           {
             num: 33,
-            prompt: "A person walks $300 \\text{ m}$ East and then $400 \\text{ m}$ North. What is the magnitude of the person's net displacement?",
+            prompt: "A light ray strikes a flat mirror at an angle of $35^\\circ$ measured from the normal. What is the angle of reflection measured from the normal?",
             options: [
-              { text: "$100 \\text{ m}$", correct: false },
-              { text: "$350 \\text{ m}$", correct: false },
-              { text: "$450 \\text{ m}$", correct: false },
-              { text: "$500 \\text{ m}$", correct: true }
+              { text: "$17.5^\\circ$", correct: false },
+              { text: "$35^\\circ$", correct: true },
+              { text: "$55^\\circ$", correct: false },
+              { text: "$70^\\circ$", correct: false }
             ]
           },
           {
             num: 34,
-            prompt: "An object travels $50 \\text{ m}$ West and then $50 \\text{ m}$ East. The total distance traveled and the magnitude of the displacement are:",
+            prompt: "A light ray hits a flat mirror so that the angle between the incoming ray and the <em>mirror surface</em> is $25^\\circ$. What is the angle of incidence measured from the normal?",
             options: [
-              { text: "Distance: $0 \\text{ m}$, Displacement: $0 \\text{ m}$.", correct: false },
-              { text: "Distance: $50 \\text{ m}$, Displacement: $100 \\text{ m}$.", correct: false },
-              { text: "Distance: $100 \\text{ m}$, Displacement: $0 \\text{ m}$.", correct: true },
-              { text: "Distance: $100 \\text{ m}$, Displacement: $100 \\text{ m}$.", correct: false }
+              { text: "$25^\\circ$", correct: false },
+              { text: "$45^\\circ$", correct: false },
+              { text: "$65^\\circ$", correct: true },
+              { text: "$90^\\circ$", correct: false }
             ]
           },
           {
             num: 35,
-            prompt: "A car maintains a speed of $60 \\text{ km/h}$ while turning a corner. Is the car accelerating?",
+            prompt: "Light travels through a piece of glass at $2.0 \\times 10^8\\text{ m/s}$. Given $c = 3.0 \\times 10^8\\text{ m/s}$ in a vacuum, what is the index of refraction of the glass?",
             options: [
-              { text: "No, because speed is constant.", correct: false },
-              { text: "No, because speed and velocity are the same.", correct: false },
-              { text: "Yes, because its direction of velocity is changing.", correct: true },
-              { text: "Yes, because its speed is high.", correct: false }
+              { text: "$0.67$", correct: false },
+              { text: "$1.5$", correct: true },
+              { text: "$2.0$", correct: false },
+              { text: "$6.0$", correct: false }
             ]
           },
           {
             num: 36,
-            prompt: "A car travels $20 \\text{ km}$ North in 0.5 hours, then $30 \\text{ km}$ East in 2.5 hours, then $20 \\text{ km}$ South in 1 hour. What is the total distance?",
+            prompt: "A concave mirror has a focal length of $10\\text{ cm}$. Where is its center of curvature located in front of the mirror?",
             options: [
-              { text: "$50 \\text{ km}$", correct: false },
-              { text: "$60 \\text{ km}$", correct: false },
-              { text: "$70 \\text{ km}$", correct: true },
-              { text: "$80 \\text{ km}$", correct: false }
+              { text: "$5\\text{ cm}$ from the mirror", correct: false },
+              { text: "$10\\text{ cm}$ from the mirror", correct: false },
+              { text: "$20\\text{ cm}$ from the mirror", correct: true },
+              { text: "$40\\text{ cm}$ from the mirror", correct: false }
             ]
           },
           {
             num: 37,
-            prompt: "From item #36, what is the total time of travel?",
+            prompt: "Using $n = c/v$ with $c = 3.0 \\times 10^8\\text{ m/s}$, what is the speed of light in a medium with index of refraction $n = 1.25$?",
             options: [
-              { text: "$1.5 \\text{ hrs}$", correct: false },
-              { text: "$2 \\text{ hrs}$", correct: false },
-              { text: "$3.5 \\text{ hrs}$", correct: false },
-              { text: "$4 \\text{ hrs}$", correct: true }
+              { text: "$2.4 \\times 10^8\\text{ m/s}$", correct: true },
+              { text: "$3.75 \\times 10^8\\text{ m/s}$", correct: false },
+              { text: "$1.25 \\times 10^8\\text{ m/s}$", correct: false },
+              { text: "$4.25 \\times 10^8\\text{ m/s}$", correct: false }
             ]
           },
           {
             num: 38,
-            prompt: "From item #36, what is the average speed?",
+            prompt: "Suppose a ray of light passes from a medium with $n_1 = 1.5$ into a medium with $n_2 = 1.33$ at an oblique angle to the normal. How do its speed and bending direction change?",
             options: [
-              { text: "$15.5 \\text{ km/hr}$", correct: false },
-              { text: "$17.5 \\text{ km/hr}$", correct: true },
-              { text: "$19.5 \\text{ km/hr}$", correct: false },
-              { text: "$21.5 \\text{ km/hr}$", correct: false }
+              { text: "It speeds up and bends away from the normal.", correct: true },
+              { text: "It slows down and bends toward the normal.", correct: false },
+              { text: "It speeds up and bends toward the normal.", correct: false },
+              { text: "It slows down and stays unbent.", correct: false }
             ]
           },
           {
             num: 39,
-            prompt: "From item #36, what is the displacement?",
+            prompt: "A student moves a small candle closer to a concave mirror from well beyond the focal point to just inside the focal point. What general shift occurs in the image?",
             options: [
-              { text: "$20 \\text{ km, North}$", correct: false },
-              { text: "$30 \\text{ km, East}$", correct: true },
-              { text: "$20 \\text{ km, East}$", correct: false },
-              { text: "$30 \\text{ km, North}$", correct: false }
+              { text: "It transitions from a real, inverted image to a virtual, upright image behind the mirror.", correct: true },
+              { text: "It stays virtual and upright the entire time.", correct: false },
+              { text: "It shrinks to zero size at the focal point and disappears forever.", correct: false },
+              { text: "It becomes a convex mirror image.", correct: false }
             ]
           },
           {
             num: 40,
-            prompt: "From item #36, what is the average velocity?",
+            prompt: "A store owner wants a single mirror near a ceiling corner to monitor a wide aisle and see shoppers from many angles at once. Which mirror is the better choice and why?",
             options: [
-              { text: "$5 \\text{ km/hr, North}$", correct: false },
-              { text: "$7.5 \\text{ km/hr, East}$", correct: true },
-              { text: "$5 \\text{ km/hr, East}$", correct: false },
-              { text: "$7.5 \\text{ km/hr, North}$", correct: false }
+              { text: "A convex mirror, because it diverges light and gives a wide field of view.", correct: true },
+              { text: "A flat mirror, because it magnifies distant shoppers two times.", correct: false },
+              { text: "A concave mirror, because it spreads light evenly across an entire warehouse.", correct: false },
+              { text: "Any mirror works identically regardless of curvature.", correct: false }
             ]
           }
         ]
       },
       {
         id: "III",
-        title: "Section III. Five Kinematic Equations [20 points]",
+        title: "Section III. Electricity and Circuits [20 points]",
         questions: [
           {
             num: 41,
-            prompt: "Which of the following is <strong>NOT</strong> a kinematic equation for constant acceleration?",
+            prompt: "What is the standard SI unit of electric current ($I$)?",
             options: [
-              { text: "$v_f = v_i + at$", correct: false },
-              { text: "$\\Delta x = v_i t + \\frac{1}{2} a t^2$", correct: false },
-              { text: "$v_f^2 = v_i^2 + 2a\\Delta x$", correct: false },
-              { text: "$a = \\Delta x / t$", correct: true }
+              { text: "Volt ($\\text{V}$)", correct: false },
+              { text: "Ohm ($\\Omega$)", correct: false },
+              { text: "Ampere ($\\text{A}$)", correct: true },
+              { text: "Watt ($\\text{W}$)", correct: false }
             ]
           },
           {
             num: 42,
-            prompt: "A bus driver that initially goes at 45 $km/hr$ steps on the brake until the bus comes to a <em>complete stop</em>. What is the final velocity ($v_f$) of the bus?",
+            prompt: "What is the standard SI unit of electrical resistance ($R$)?",
             options: [
-              { text: "$0$ $m/s$", correct: true },
-              { text: "$22.5$ $m/s$", correct: false },
-              { text: "$45$ $m/s$", correct: false },
-              { text: "$30$ $m/s$", correct: false }
+              { text: "Ampere ($\\text{A}$)", correct: false },
+              { text: "Ohm ($\\Omega$)", correct: true },
+              { text: "Volt ($\\text{V}$)", correct: false },
+              { text: "Coulomb ($\\text{C}$)", correct: false }
             ]
           },
           {
             num: 43,
-            prompt: "A ball is <em>dropped</em> from the rooftop of a building. What is the initial velocity ($v_i$) of the ball?",
+            prompt: "Which equation correctly states Ohm's Law?",
             options: [
-              { text: "$0$ $m/s$", correct: true },
-              { text: "$9.8$ $m/s$", correct: false },
-              { text: "$5$ $m/s$", correct: false },
-              { text: "$7$ $m/s$", correct: false }
+              { text: "$V = IR$", correct: true },
+              { text: "$V = \\dfrac{I}{R}$", correct: false },
+              { text: "$R = VI$", correct: false },
+              { text: "$I = VR$", correct: false }
             ]
           },
           {
             num: 44,
-            prompt: "What is the acceleration due to gravity near the Earth's surface?",
+            prompt: "What is an <em>electric circuit</em>?",
             options: [
-              { text: "$0$ $m/s^2$", correct: false },
-              { text: "$9.8$ $m/s^2$", correct: true },
-              { text: "$5$ $m/s^2$", correct: false },
-              { text: "$7$ $m/s^2$", correct: false }
+              { text: "A magnet wrapped in copper wire", correct: false },
+              { text: "A closed or complete path through which electric charge can flow", correct: true },
+              { text: "A device that stores only heat energy", correct: false },
+              { text: "Any piece of plastic used to block electricity", correct: false }
             ]
           },
           {
             num: 45,
-            prompt: "A bicycle accelerates from rest (<strong>$v_i = 0 \\text{ m/s}$</strong>) to $15 \\text{ m/s}$ in $3.0 \\text{ seconds}$. To solve for the acceleration, which of the kinematic equations can be used here?",
+            prompt: "In a <em>series</em> circuit, how many paths exist for electric current to flow through the connected components?",
             options: [
-              { text: "$v_f = v_i + at$", correct: true },
-              { text: "$\\Delta x = v_i t + \\frac{1}{2} a t^2$", correct: false },
-              { text: "$\\Delta x = \\frac{1}{2}(v_i + v_f)t$", correct: false },
-              { text: "$v_f^2 = v_i^2 + 2a\\Delta x$", correct: false }
+              { text: "Only one path", correct: true },
+              { text: "Two or more separate branches", correct: false },
+              { text: "Infinitely many paths", correct: false },
+              { text: "Zero paths at all times", correct: false }
             ]
           },
           {
             num: 46,
-            prompt: "Use your answer in the previous item to solve for the acceleration.",
+            prompt: "In a <em>parallel</em> circuit, components are connected across common points so that charge has:",
             options: [
-              { text: "$4$ $m/s^2$", correct: false },
-              { text: "$5$ $m/s^2$", correct: true },
-              { text: "$6$ $m/s^2$", correct: false },
-              { text: "$7$ $m/s^2$", correct: false }
+              { text: "Only a single path through every device", correct: false },
+              { text: "Multiple branching paths", correct: true },
+              { text: "No connection to the voltage source", correct: false },
+              { text: "Equal resistance in every wire", correct: false }
             ]
           },
           {
             num: 47,
-            prompt: "A car is traveling at $10 \\text{ m/s}$ and accelerates at $2.0 \\text{ m/s}^2$ for $5.0 \\text{ seconds}$. To solve for its final velocity, what kinematic equation should be used?",
+            prompt: "In circuit diagrams, what does an <em>open switch</em> typically indicate?",
             options: [
-              { text: "$v_f = v_i + at$", correct: true },
-              { text: "$\\Delta x = v_i t + \\frac{1}{2} a t^2$", correct: false },
-              { text: "$\\Delta x = \\frac{1}{2}(v_i + v_f)t$", correct: false },
-              { text: "$v_f^2 = v_i^2 + 2a\\Delta x$", correct: false }
+              { text: "A break in the path that stops current flow", correct: true },
+              { text: "A short circuit with maximum current", correct: false },
+              { text: "A resistor with zero resistance", correct: false },
+              { text: "A battery connected backward", correct: false }
             ]
           },
           {
             num: 48,
-            prompt: "Use your answer in the previous item to solve for the final velocity.",
+            prompt: "What happens to the other bulbs in a simple <em>series</em> circuit if one bulb burns out (creating an open gap in that path)?",
             options: [
-              { text: "$14$ $m/s$", correct: false },
-              { text: "$16$ $m/s$", correct: false },
-              { text: "$18$ $m/s$", correct: false },
-              { text: "$20$ $m/s$", correct: true }
+              { text: "They all go out because the single current path is broken.", correct: true },
+              { text: "They all shine twice as brightly.", correct: false },
+              { text: "Only the bulbs before the burned-out bulb stay lit.", correct: false },
+              { text: "Their resistance drops to zero.", correct: false }
             ]
           },
           {
             num: 49,
-            prompt: "A skydiver falls from rest. Ignoring air resistance, what is her velocity after $4.0 \\text{ seconds}$? (Use $g = 9.8 \\text{ m/s}^2$) In solving this problem, which kinematic equation should be used?",
+            prompt: "If one branch lamp burns out in a standard <em>parallel</em> lighting circuit, what happens to the remaining parallel lamps?",
             options: [
-              { text: "$v_f = v_i + at$", correct: true },
-              { text: "$\\Delta x = v_i t + \\frac{1}{2} a t^2$", correct: false },
-              { text: "$\\Delta x = \\frac{1}{2}(v_i + v_f)t$", correct: false },
-              { text: "$v_f^2 = v_i^2 + 2a\\Delta x$", correct: false }
+              { text: "They remain lit because they still have complete paths to the source.", correct: true },
+              { text: "They all immediately go out.", correct: false },
+              { text: "They reverse current direction every second.", correct: false },
+              { text: "They lose all voltage across them.", correct: false }
             ]
           },
           {
             num: 50,
-            prompt: "Use your answer in the previous item to solve for the final velocity.",
+            prompt: "Keeping voltage ($V$) constant, what happens to current ($I$) when resistance ($R$) is increased?",
             options: [
-              { text: "$9.8 \\text{ m/s}$", correct: false },
-              { text: "$19.6 \\text{ m/s}$", correct: false },
-              { text: "$29.4 \\text{ m/s}$", correct: false },
-              { text: "$39.2 \\text{ m/s}$", correct: true }
+              { text: "Current decreases.", correct: true },
+              { text: "Current increases.", correct: false },
+              { text: "Current stays unchanged.", correct: false },
+              { text: "Current becomes negative.", correct: false }
             ]
           },
           {
             num: 51,
-            prompt: "An object accelerates from $v_i = 5 \\text{ m/s}$ to $v_f = 25 \\text{ m/s}$ over a displacement of $60 \\text{ m}$. What is the magnitude of the constant acceleration? In solving this problem, which kinematic equation should be used?",
+            prompt: "Which statement best describes electric current in a wire?",
             options: [
-              { text: "$v_f = v_i + at$", correct: false },
-              { text: "$\\Delta x = v_i t + \\frac{1}{2} a t^2$", correct: false },
-              { text: "$\\Delta x = \\frac{1}{2}(v_i + v_f)t$", correct: false },
-              { text: "$v_f^2 = v_i^2 + 2a\\Delta x$", correct: true }
+              { text: "The rate of flow of electric charge", correct: true },
+              { text: "The total chemical energy inside a battery", correct: false },
+              { text: "The opposition to charge flow only", correct: false },
+              { text: "The thickness of the insulation around a wire", correct: false }
             ]
           },
           {
             num: 52,
-            prompt: "Use your answer in the previous item to solve for the acceleration.",
+            prompt: "Why are household outlets generally wired in <em>parallel</em> rather than in <em>series</em>?",
             options: [
-              { text: "$2.0 \\text{ m/s}^2$", correct: false },
-              { text: "$3.0 \\text{ m/s}^2$", correct: false },
-              { text: "$5.0 \\text{ m/s}^2$", correct: true },
-              { text: "$6.0 \\text{ m/s}^2$", correct: false }
+              { text: "Appliances can be turned on or off independently and receive full line voltage.", correct: true },
+              { text: "Turning off one lamp turns off the entire house safely.", correct: false },
+              { text: "Parallel wiring uses no electrical current.", correct: false },
+              { text: "Series wiring gives every appliance a higher voltage than the source.", correct: false }
             ]
           },
           {
             num: 53,
-            prompt: "A ball is thrown straight up. At the <em>peak</em> of its trajectory, what is its instantaneous velocity?",
+            prompt: "A $12\\text{ V}$ battery is connected across a $4\\,\\Omega$ resistor. What is the current flowing through the resistor?",
             options: [
-              { text: "$v=0$ m/s", correct: true },
-              { text: "$v=3$ m/s", correct: false },
-              { text: "$v=10$ m/s", correct: false },
-              { text: "$v=12$ m/s", correct: false }
+              { text: "$0.33\\text{ A}$", correct: false },
+              { text: "$3.0\\text{ A}$", correct: true },
+              { text: "$8.0\\text{ A}$", correct: false },
+              { text: "$48\\text{ A}$", correct: false }
             ]
           },
           {
             num: 54,
-            prompt: "What is the average velocity of an object that moves from a position of $x=2 \\text{ m}$ to $x=14 \\text{ m}$ in $3 \\text{ seconds}$?",
+            prompt: "A current of $2.5\\text{ A}$ flows through a heater when a potential difference of $120\\text{ V}$ is applied. What is the resistance of the heater?",
             options: [
-              { text: "$2 \\text{ m/s}$", correct: false },
-              { text: "$3 \\text{ m/s}$", correct: false },
-              { text: "$4 \\text{ m/s}$", correct: true },
-              { text: "$5 \\text{ m/s}$", correct: false }
+              { text: "$0.021\\,\\Omega$", correct: false },
+              { text: "$48\\,\\Omega$", correct: true },
+              { text: "$122.5\\,\\Omega$", correct: false },
+              { text: "$300\\,\\Omega$", correct: false }
             ]
           },
           {
             num: 55,
-            prompt: "A bus slows down from <strong>$v_i = 25 \\text{ m/s}$</strong> to a complete stop (<strong>$v_f = 0 \\text{ m/s}$</strong>) over a distance of <strong>$\\Delta x = 125 \\text{ m}$</strong>. Which equation should be used to find the constant acceleration (<strong>$a$</strong>)?",
+            prompt: "A $6\\,\\Omega$ resistor carries a steady current of $1.5\\text{ A}$. What is the voltage across the resistor?",
             options: [
-              { text: "$v_f = v_i + at$", correct: false },
-              { text: "$\\Delta x = v_i t + \\frac{1}{2} a t^2$", correct: false },
-              { text: "$\\Delta x = \\frac{1}{2}(v_i + v_f)t$", correct: false },
-              { text: "$v_f^2 = v_i^2 + 2a\\Delta x$", correct: true }
+              { text: "$4.0\\text{ V}$", correct: false },
+              { text: "$7.5\\text{ V}$", correct: false },
+              { text: "$9.0\\text{ V}$", correct: true },
+              { text: "$12.0\\text{ V}$", correct: false }
             ]
           },
           {
             num: 56,
-            prompt: "Using the equation from the previous question, what is the constant acceleration?",
+            prompt: "Three resistors of $3\\,\\Omega$, $5\\,\\Omega$, and $7\\,\\Omega$ are connected in <em>series</em>. What is their total equivalent resistance?",
             options: [
-              { text: "$-1.0 \\text{ m/s}^2$", correct: false },
-              { text: "$-2.5 \\text{ m/s}^2$", correct: true },
-              { text: "$-5.0 \\text{ m/s}^2$", correct: false },
-              { text: "$-10.0 \\text{ m/s}^2$", correct: false }
+              { text: "$1.4\\,\\Omega$", correct: false },
+              { text: "$5.0\\,\\Omega$", correct: false },
+              { text: "$15\\,\\Omega$", correct: true },
+              { text: "$105\\,\\Omega$", correct: false }
             ]
           },
           {
             num: 57,
-            prompt: "How much time (<strong>$t$</strong>) does it take for the bus to come to a stop?",
+            prompt: "A $24\\text{ V}$ source is connected to a single $8\\,\\Omega$ resistor. If the resistance is doubled to $16\\,\\Omega$ at the same voltage, what is the new current?",
             options: [
-              { text: "$5.0 \\text{ s}$", correct: false },
-              { text: "$8.0 \\text{ s}$", correct: false },
-              { text: "$10.0 \\text{ s}$", correct: true },
-              { text: "$15.0 \\text{ s}$", correct: false }
+              { text: "$1.5\\text{ A}$", correct: true },
+              { text: "$3.0\\text{ A}$", correct: false },
+              { text: "$6.0\\text{ A}$", correct: false },
+              { text: "$12.0\\text{ A}$", correct: false }
             ]
           },
           {
             num: 58,
-            prompt: "A drone accelerates at <strong>$a = 4.0 \\text{ m/s}^2$</strong> for <strong>$t = 5.0 \\text{ seconds}$</strong>, traveling a total distance of <strong>$\\Delta x = 125 \\text{ m}$</strong>. What was the drone's initial velocity (<strong>$v_i$</strong>)?",
+            prompt: "Two identical resistors are connected first in <em>series</em> and then in <em>parallel</em> to the same battery. In which arrangement is the total resistance smaller and the total current from the battery larger?",
             options: [
-              { text: "$15 \\text{ m/s}$", correct: true },
-              { text: "$10 \\text{ m/s}$", correct: false },
-              { text: "$5 \\text{ m/s}$", correct: false },
-              { text: "$0 \\text{ m/s}$", correct: false }
+              { text: "Parallel", correct: true },
+              { text: "Series", correct: false },
+              { text: "Both", correct: false },
+              { text: "Neither", correct: false }
             ]
           },
           {
             num: 59,
-            prompt: "What is the final velocity (<strong>$v_f$</strong>) of the drone after the $5.0 \\text{ seconds}$?",
+            prompt: "Two resistors ($R_1 = 6\\,\\Omega$ and $R_2 = 12\\,\\Omega$) are connected in series to a battery. Which resistor has the larger voltage drop across it?",
             options: [
-              { text: "$35 \\text{ m/s}$", correct: true },
-              { text: "$20 \\text{ m/s}$", correct: false },
-              { text: "$25 \\text{ m/s}$", correct: false },
-              { text: "$30 \\text{ m/s}$", correct: false }
+              { text: "$R_2$ ($12\\,\\Omega$)", correct: true },
+              { text: "$R_1$ ($6\\,\\Omega$)", correct: false },
+              { text: "Both have equal voltage drops", correct: false },
+              { text: "Neither has a voltage drop", correct: false }
             ]
           },
           {
             num: 60,
-            prompt: "If the drone immediately begins to decelerate at <strong>$a = -10 \\text{ m/s}^2$</strong> after the first $5.0 \\text{ seconds}$, how far does it travel before coming to a complete stop?",
+            prompt: "A student builds a simple circuit with a battery, a closed switch, a working bulb, and connecting wires, yet the bulb does not light. Which troubleshooting step is most appropriate first?",
             options: [
-              { text: "$56.25 \\text{ m}$", correct: true },
-              { text: "$55.75 \\text{ m}$", correct: false },
-              { text: "$60.25 \\text{ m}$", correct: false },
-              { text: "$61.25 \\text{ m}$", correct: false }
+              { text: "Check for loose wire connections or a dead/weak battery along the loop.", correct: true },
+              { text: "Replace the battery with a thicker plastic rod.", correct: false },
+              { text: "Remove the battery completely while keeping the wires connected.", correct: false },
+              { text: "Claim Ohm's law does not apply to bulbs.", correct: false }
             ]
           }
         ]
